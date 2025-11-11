@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "che-hero",
+      "description": "Hero image showing a portrait of Che Guevara.",
+      "imageUrl": "https://images.unsplash.com/photo-1758339265066-fcb44a7c9497?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cG9ydHJhaXQlMjByZXZvbHV0aW9uYXJ5fGVufDB8fHx8MTc2Mjg5NTI1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portrait revolutionary"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Historic photo of Che Guevara speaking.",
+      "imageUrl": "https://images.unsplash.com/photo-1695795772061-23f5d9ef90ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoaXN0b3JpYyUyMHNwZWVjaHxlbnwwfHx8fDE3NjI4OTUyNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "historic speech"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Che Guevara with fellow revolutionaries.",
+      "imageUrl": "https://images.unsplash.com/photo-1714765345861-545359049d8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZXZvbHV0aW9uYXJpZXMlMjBncm91cHxlbnwwfHx8fDE3NjI4OTUyNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "revolutionaries group"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A candid photo of Che Guevara.",
+      "imageUrl": "https://images.unsplash.com/photo-1531734510209-2da4a139a53a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYW5kaWQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjI4NjQ5MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "candid portrait"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Che Guevara during a trip.",
+      "imageUrl": "https://images.unsplash.com/photo-1713351747147-427ae66b1849?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0cmF2ZWwlMjB2aW50YWdlfGVufDB8fHx8MTc2Mjg5NTI1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "travel vintage"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Che Guevara in a formal setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1758367676838-cd9e920ac110?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmb3JtYWwlMjBsZWFkZXJ8ZW58MHx8fHwxNzYyODk1MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "formal leader"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Che Guevara smiling.",
+      "imageUrl": "https://images.unsplash.com/photo-1689045246827-3b2a4ac9bfb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbWlsaW5nJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyNzg1NzQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling portrait"
+    },
+    {
+      "id": "video-1",
+      "description": "Thumbnail for a documentary about Che.",
+      "imageUrl": "https://images.unsplash.com/photo-1632670468093-6e7a07ae9848?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkb2N1bWVudGFyeSUyMGZpbG18ZW58MHx8fHwxNzYyODk1MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "documentary film"
+    },
+    {
+      "id": "video-2",
+      "description": "Thumbnail for a conference video.",
+      "imageUrl": "https://images.unsplash.com/photo-1759922378187-11a435837df8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb25mZXJlbmNlJTIwYWNhZGVtaWN8ZW58MHx8fHwxNzYyODk1MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "conference academic"
+    },
+    {
+      "id": "video-3",
+      "description": "Thumbnail for an interview.",
+      "imageUrl": "https://images.unsplash.com/photo-1758520144424-2e04f4ad7f60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxpbnRlcnZpZXclMjB0YWxrfGVufDB8fHx8MTc2Mjg5NTI1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "interview talk"
+    },
+    {
+      "id": "biography-1",
+      "description": "Image for Che's early years.",
+      "imageUrl": "https://images.unsplash.com/photo-1759006728134-1090c6eace93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGlsZGhvb2QlMjB2aW50YWdlfGVufDB8fHx8MTc2Mjg5NTI1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "childhood vintage"
+    },
+    {
+      "id": "biography-2",
+      "description": "Image for Che's motorcycle diaries era.",
+      "imageUrl": "https://images.unsplash.com/photo-1762858180800-1769ed6b2da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3RvcmN5Y2xlJTIwam91cm5leXxlbnwwfHx8fDE3NjI4OTUyNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "motorcycle journey"
+    },
+    {
+      "id": "biography-3",
+      "description": "Image for the Cuban Revolution.",
+      "imageUrl": "https://images.unsplash.com/photo-1681181925977-27dd96cf5e03?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyZXZvbHV0aW9uJTIwaGlzdG9yeXxlbnwwfHx8fDE3NjI4OTUyNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "revolution history"
+    }
+  ]
 }
