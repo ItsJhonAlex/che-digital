@@ -27,7 +27,7 @@ export default function Home() {
             Cátedra Ernesto Guevara de la Serna
           </h1>
           <p className="mt-4 max-w-[700px] text-lg md:text-xl text-primary-foreground/90 font-light">
-            Un espacio digital para la preservación, difusión y estudio riguroso del pensamiento y obra del Che Guevara.
+            Un espacio digital para la preservación, difusión y estudio del pensamiento y obra del Che Guevara.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4">
             <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold">
@@ -36,7 +36,7 @@ export default function Home() {
                 <ArrowRight className="ml-2" />
               </Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="border-primary-foreground/50 text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground">
+            <Button asChild size="lg" variant="outline" className="border-primary-foreground/30 bg-transparent text-primary-foreground hover:bg-primary-foreground/20 hover:border-primary-foreground/50 transition-all">
               <Link href="/produccion-cientifica">
                 Ver Investigaciones
               </Link>

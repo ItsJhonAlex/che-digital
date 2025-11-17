@@ -40,6 +40,7 @@ export interface TimelineEvent {
   description: string;
   imageUrl: string;
   imageHint: string;
+  detailedContent?: string;
 }
 
 export interface AcademicLink {
